@@ -22,7 +22,7 @@ return {
       json = { "prettier" },
       lua = { "stylua" },
       markdown = { "markdownlint", "prettier", fix = true },
-      python = { "ruff_format", "ruff_fix", "ruff_organize_imports" },
+      python = { "ruff_fix", "ruff_organize_imports", "ruff_format" },
       sh = { "shfmt" },
       typescript = { "prettier" },
       yaml = { "yamlfmt", "prettier" },
