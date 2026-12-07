@@ -3,7 +3,6 @@ return {
   dependencies = { 'rafamadriz/friendly-snippets' },
   version = '1.*',
 
-  -- TODO Add capabilities to lspconfig
   opts = {
     signature = { enabled = true },
     sources = {

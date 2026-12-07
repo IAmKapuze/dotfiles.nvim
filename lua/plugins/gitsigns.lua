@@ -13,8 +13,8 @@ return {
   end,
 
   keys = {
-    { "]h",         "<cmd>Gitsigns next_hunk<CR>",                 mode = { "n", "v" }, desc = "Git: jump to next [h]unk" },
-    { "[h",         "<cmd>Gitsigns prev_hunk<CR>",                 mode = { "n", "v" }, desc = "Git: jump to previous [h]unk" },
+    { "]h",         "<cmd>Gitsigns nav_hunk next<CR>",             mode = { "n", "v" }, desc = "Git: jump to next [h]unk" },
+    { "[h",         "<cmd>Gitsigns nav_hunk prev<CR>",             mode = { "n", "v" }, desc = "Git: jump to previous [h]unk" },
     { "<leader>gs", "<cmd>Gitsigns stage_hunk<CR>",                mode = { "n" },      desc = "Git: [s]tage hunk" },
     { "<leader>gs", function()
       require("gitsigns").stage_hunk({ vim.fn.line('.'), vim.fn.line('v') })
