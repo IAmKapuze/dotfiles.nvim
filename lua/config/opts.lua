@@ -19,6 +19,7 @@ vim.opt.cursorline = true
 vim.opt.scrolloff = 5
 vim.opt.hlsearch = true
 vim.opt.diffopt:append "linematch:60"
+vim.opt.diffopt:append "hiddenoff"
 vim.opt.breakindent = true
 vim.opt.expandtab = true
 vim.opt.shiftwidth = 4

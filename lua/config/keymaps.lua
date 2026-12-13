@@ -22,3 +22,6 @@ vim.keymap.set('n',          '<leader>bc', '<cmd>bdelete<CR>',            { desc
 vim.keymap.set('n',          '<leader>c',  '<cmd>cd %:p:h<CR>',           { desc = '[c]d to dir of the current file' })
 vim.keymap.set('n',          '<leader>ws', '<cmd>split<CR>',              { desc = '[s]plit window' })
 vim.keymap.set('n',          '<leader>wv', '<cmd>vsplit<CR>',             { desc = '[v]split window' })
+vim.keymap.set('n',          '<leader>dt', '<cmd>diffthis<CR>',           { desc = 'Enable diff in [t]his window' })
+vim.keymap.set('n',          '<leader>do', '<cmd>diffoff<CR>',            { desc = '[o]ff diff in this window' })
+vim.keymap.set('n',          '<leader>dO', '<cmd>diffoff!<CR>',           { desc = '[O]ff diff in this tab (including hidden buffers)' })
